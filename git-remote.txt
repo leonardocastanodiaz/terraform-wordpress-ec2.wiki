@@ -1,0 +1,5 @@
+13:14 $ gr
+origin  https://github.com/leonardocastanodiaz/terraform-wordpress-ec2.wiki.git (fetch)
+origin  https://github.com/leonardocastanodiaz/terraform-wordpress-ec2.wiki.git (push)
+
+github.com:leonardocastanodiaz/terraform-wordpress-ec2.wiki.git
